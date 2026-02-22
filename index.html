@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Iron Covenant Apparel</title>
+  <meta name="description" content="Military discipline, Christian conviction, grind mindset. Shop mission-ready t-shirts with secure Shopify checkout.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Crimson+Pro:wght@400;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    :root {
+      --bg: #0f120e;
+      --bg-panel: #1a1f18;
+      --accent: #c2a14d; /* Brass */
+      --ink: #f5f1e4;
+      --ink-soft: #b0ad9e;
+      --line: #3d4536;
+      --cta: #8c3020; /* Deep Clay */
+      --radius: 4px; /* More "military" square corners */
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      background-image: url('https://www.transparenttextures.com/patterns/carbon-fibre.png');
+      color: var(--ink);
+      font-family: 'Crimson Pro', serif;
+      line-height: 1.6;
+    }
+
+    /* Typography */
+    h1, h2, h3, .btn, .eyebrow, .tagline {
+      font-family: 'Barlow Condensed', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .eyebrow { color: var(--accent); font-size: 0.8rem; margin: 0; }
+    h1 { font-size: 2.5rem; margin: 0; line-height: 1; }
+
+    .site-header {
+      border-bottom: 1px solid var(--line);
+      padding: 2rem 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .site-nav a {
+      color: var(--ink);
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 700;
+    }
+
+    /* Mission Brief Box */
+    .mission-brief {
+      padding: 4rem 1rem;
+      text-align: center;
+    }
+
+    .brief-box {
+      max-width: 700px;
+      margin: 0 auto;
+      border: 2px solid var(--accent);
+      padding: 3rem 2rem;
+      position: relative;
+      background: rgba(0,0,0,0.4);
+    }
+
+    .brief-label {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--bg);
+      padding: 0 15px;
+      color: var(--accent);
+    }
+
+    /* Panel & Shop */
+    .panel {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+    }
+
+    .btn-primary {
+      background: var(--cta);
+      color: white;
+      border: none;
+      padding: 1rem 2rem;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    /* About Section */
+    .about-section {
+      padding: 4rem 1rem;
+      background: rgba(255,255,255,0.02);
+    }
+
+    .about-container { max-width: 800px; margin: 0 auto; }
+    .testimony-quote {
+      font-style: italic;
+      font-size: 1.4rem;
+      border-left: 4px solid var(--accent);
+      padding-left: 2rem;
+      margin: 2rem 0;
+      color: var(--ink-soft);
+    }
+
+    /* Guarantee Grid */
+    .guarantee-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1px;
+      background: var(--line);
+      max-width: 1100px;
+      margin: 4rem auto;
+    }
+
+    .g-card {
+      background: var(--bg);
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .g-card strong { color: var(--accent); display: block; margin-bottom: 0.5rem; }
+
+    footer { text-align: center; padding: 4rem; border-top: 1px solid var(--line); }
+
+    @media (max-width: 768px) {
+      .site-header { flex-direction: column; text-align: center; gap: 1rem; }
+      .site-nav a { margin: 0 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#shop">Skip to shirts</a>
+
+  <header class="site-header">
+    <div class="brand">
+      <p class="eyebrow">FAITH + DISCIPLINE + EXECUTION</p>
+      <h1>Iron Covenant Apparel</h1>
+      <p class="headline-copy">Simple shopping. Mission-driven shirts. Secure checkout.</p>
+    </div>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#shop">Shop Shirts</a>
+      <a href="#size-guide">Size Guide</a>
+      <a href="#checkout">How To Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h2 id="hero-title">Built for men and women who work hard, stand on faith, and stay ready.</h2>
+        <p>Choose your shirt, confirm your fit, and complete checkout on Shopify in minutes.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shop">View Shirts</a>
+          <a class="btn btn-secondary" href="#size-guide">Find My Size</a>
+        </div>
+      </div>
+      <div class="hero-badges" aria-label="Shopping steps">
+        <article>
+          <h3>1. Pick Shirt</h3>
+          <p>Browse all styles in one place.</p>
+        </article>
+        <article>
+          <h3>2. Confirm Fit</h3>
+          <p>Use the size chart and quick size finder.</p>
+        </article>
+        <article>
+          <h3>3. Checkout</h3>
+          <p>Pay securely with Shopify checkout.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="shop" class="panel" aria-labelledby="shop-title">
+      <div class="panel-heading">
+        <h2 id="shop-title">Mission-Ready T-Shirts</h2>
+        <p>Click a shirt, choose your size, and add to cart.</p>
+      </div>
+
+      <div id="shopify-status" class="notice" aria-live="polite"></div>
+      <div id="shopify-collection"></div>
+    </section>
+
+    <section id="size-guide" class="panel" aria-labelledby="size-title">
+      <div class="panel-heading">
+        <h2 id="size-title">Size Difference Explained</h2>
+        <p>Use this guide to avoid guesswork before checkout.</p>
+      </div>
+
+      <div class="fit-cards">
+        <article>
+          <h3>Standard Fit</h3>
+          <p>Balanced fit through chest and shoulders. Most customers choose this.</p>
+        </article>
+        <article>
+          <h3>Athletic Fit</h3>
+          <p>More tapered around the waist. Feels closer to the body.</p>
+        </article>
+        <article>
+          <h3>Relaxed Fit</h3>
+          <p>Extra room in chest and torso. Good for a looser feel.</p>
+        </article>
+      </div>
+
+      <div class="table-wrap" role="region" aria-label="Shirt size chart">
+        <table>
+          <thead>
+            <tr>
+              <th>Size</th>
+              <th>Chest (in)</th>
+              <th>Body Length (in)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>S</td>
+              <td>34 - 37</td>
+              <td>28</td>
+            </tr>
+            <tr>
+              <td>M</td>
+              <td>38 - 41</td>
+              <td>29</td>
+            </tr>
+            <tr>
+              <td>L</td>
+              <td>42 - 45</td>
+              <td>30</td>
+            </tr>
+            <tr>
+              <td>XL</td>
+              <td>46 - 49</td>
+              <td>31</td>
+            </tr>
+            <tr>
+              <td>2XL</td>
+              <td>50 - 53</td>
+              <td>32</td>
+            </tr>
+            <tr>
+              <td>3XL</td>
+              <td>54 - 57</td>
+              <td>33</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="size-tool">
+        <h3>Quick Size Finder</h3>
+        <p>Enter chest measurement and fit preference for a fast recommendation.</p>
+
+        <form id="size-form" novalidate>
+          <label for="chest-size">Chest measurement (inches)</label>
+          <input id="chest-size" name="chest-size" type="number" min="30" max="65" step="0.5" required>
+
+          <label for="fit-preference">Fit preference</label>
+          <select id="fit-preference" name="fit-preference">
+            <option value="standard">Standard</option>
+            <option value="snug">Athletic (snugger)</option>
+            <option value="relaxed">Relaxed (looser)</option>
+          </select>
+
+          <button type="submit" class="btn btn-primary">Show Recommended Size</button>
+        </form>
+
+        <p id="size-result" class="size-result" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="checkout" class="panel" aria-labelledby="checkout-title">
+      <div class="panel-heading">
+        <h2 id="checkout-title">Checkout Is Simple</h2>
+      </div>
+
+      <ol class="checkout-steps">
+        <li>Pick your shirt and size in the shop section.</li>
+        <li>Click <strong>Add to Cart</strong>.</li>
+        <li>Open the cart and press <strong>Checkout Securely</strong>.</li>
+        <li>Fill shipping and payment details on Shopify and place order.</li>
+      </ol>
+
+      <p class="checkout-note">Shopify handles payment processing and order confirmation automatically.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Iron Covenant Apparel</p>
+    <p>Discipline in work. Strength in faith.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
